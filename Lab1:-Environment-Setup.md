@@ -50,6 +50,10 @@ net1, unlike net0, will be LAN so that it can communicate properly with our Wind
 
 That should be all the configuration needed for this lab.  Now, we'll move on and work within the VMs.
 
-> Start FW01; you may need to wait a minute for it to boot
+> Start FW01
+
+> Go to the console; you may need to wait a minute for it to boot
+
+
 
 
