@@ -44,7 +44,7 @@ net1, unlike net0, will be LAN so that it can communicate properly with our Wind
 
 > Open the Bridge Dropdown
 
-> Select the Bridge with a comment marking it as a LAN network for this class
+> Select the Bridge with a comment marking it as a LAN network for this class, the same one as earlier
 
 > Click Ok
 
