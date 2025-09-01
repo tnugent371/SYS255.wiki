@@ -2,7 +2,7 @@
 
 This lab doc will overview the basic setup for using a pfSense VM as a firewall for a Windows 10 VM.
 
-> Ensure you are logged into Proxmox, that your view mode is set to Pool View, as Server View is the default, and that your SYS255 folder is opened.
+> Ensure you are logged into Proxmox (This doc uses Virtual Environment V8.4.8), that your view mode is set to Pool View, as Server View is the default, and that your SYS255 folder is opened.
 
 ![](https://github.com/Twigg021/SYS255/blob/main/images/proxmox_home.png)
 
