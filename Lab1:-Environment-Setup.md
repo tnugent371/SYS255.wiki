@@ -1,3 +1,5 @@
+# Lab1: Lab Doc
+
 This lab doc will overview the basic setup for using a pfSense VM as a firewall for a Windows 10 VM.
 
 > Ensure you are logged into Proxmox, that your view mode is set to Pool View, as Server View is the default, and that your SYS255 folder is opened.
@@ -48,11 +50,20 @@ net1, unlike net0, will be LAN so that it can communicate properly with our Wind
 
 > Click Ok
 
+### **So far, you have: for the <u>Windows 10/ WKS01 VM set net0 to LAN</u> and for the <u>pfSense/ FW01 VM set net0 to LAN and net1 to WAN</u>**
+
 That should be all the configuration needed for this lab.  Now, we'll move on and work within the VMs.
 
 > Start FW01
 
 > Go to the console; you may need to wait a minute for it to boot
+
+
+## Summary
+
+WKS01: Set net0 to LAN
+FW01: Set net0 to WAN, and net1 to LAN
+
 
 
 
