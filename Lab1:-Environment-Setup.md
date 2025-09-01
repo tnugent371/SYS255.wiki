@@ -50,8 +50,6 @@ net1, unlike net0, will be LAN so that it can communicate properly with our Wind
 
 > Click Ok
 
-### **So far, you have: for the <u>Windows 10/ WKS01 VM set net0 to LAN</u> and for the <u>pfSense/ FW01 VM set net0 to LAN and net1 to WAN</u>**
-
 That should be all the configuration needed for this lab.  Now, we'll move on and work within the VMs.
 
 > Start FW01
