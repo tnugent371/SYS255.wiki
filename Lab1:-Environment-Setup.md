@@ -1,2 +1,3 @@
 
-<img src="images/proxmox_home.png">
+
+![](../../blob/master/images/proxmox_home.png)
