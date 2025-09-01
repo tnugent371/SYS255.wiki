@@ -1,6 +1,6 @@
 This lab doc will overview the basic setup for using a pfSense VM as a firewall for a Windows 10 VM.
 
-> Ensure you are logged into Proxmox, and that your view mode is set to Pool View, as Server View is the default, and that your SYS255 folder is opened.
+> Ensure you are logged into Proxmox, that your view mode is set to Pool View, as Server View is the default, and that your SYS255 folder is opened.
 
 ![](https://github.com/Twigg021/SYS255/blob/main/images/proxmox_home.png)
 
@@ -8,11 +8,13 @@ This will be the starter page for this lab.  The two VMs highlighted in red, WKS
 
 First, we'll start by setting up these VMs to be on the correct WAN/ LANs so that they can connect to each other and the wider internet.
 
+To preface, we will be editing the Network Devices.  By default, these will be net# and will be referred to as such; however, there is no difference if it is instead em# or any other variation.
+
 > Select the WKS01 VM
 
 > Go to Hardware
 
-> Double click on Network Device
+> Double click on net0
 
 > Open the Bridge dropdown
 
@@ -26,9 +28,9 @@ Now, we'll do a similar setup for the pfSense VM
 
 > Select the FW01 VM
 
-Here, the setup will be slightly different.  Network Device 1, or net0 as it is likely labeled, will be our WAN interface, connecting to the wider internet.
+Here, the setup will be slightly different.  net0 will be our WAN interface, connecting to the wider internet.
 
-> Double-click on the upper Network Device (likely net0 or em0)
+> Double-click on net0
 
 > Open the Bridge Dropdown
 
@@ -36,14 +38,18 @@ Here, the setup will be slightly different.  Network Device 1, or net0 as it is 
 
 > Click Ok
 
-Network Device 2, unlike Network Device 1, will be LAN so that it can communicate properly with our Windows VM.
+net1, unlike net0, will be LAN so that it can communicate properly with our Windows VM.
 
-> Double-click on the lower Network Device (likely net1 or em1)
+> Double-click on net1
 
 > Open the Bridge Dropdown
 
 > Select the Bridge with a comment marking it as a LAN network for this class
 
 > Click Ok
+
+That should be all the configuration needed for this lab.  Now, we'll move on and work within the VMs.
+
+> Start FW01; you may need to wait a minute for it to boot
 
 
