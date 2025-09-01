@@ -1,5 +1,5 @@
 
 test
-![](../../blob/master/images/proxmox_logo.png)
+![](../../blob/main/images/proxmox_logo.png)
 
 testsdgf
