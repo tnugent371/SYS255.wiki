@@ -1,4 +1,4 @@
-'''
+```
 Assigned IP: 10.0.17.112
 Upstream IP: 10.0.17.2
 
@@ -17,4 +17,4 @@ Now that that is complete, we'll next go ahead and get the firewall squared away
 
 
 
-'''
+```
