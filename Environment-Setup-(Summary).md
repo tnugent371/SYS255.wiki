@@ -1,8 +1,20 @@
+'''
+Assigned IP: 10.0.17.112
+Upstream IP: 10.0.17.2
+
+Lan IPs
+fw01: 10.0.5.2
+wks01: 10.0.
+
 Start by setting network devices
-> fw01-net1: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WAN  
-> fw01-net0: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LAN  
-> wks01-net0: &nbsp;&nbsp;&nbsp;LAN  
-> dhcp01-net0: &nbsp;LAN  
-> ad01-net0: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LAN  
+> fw01-net1: WAN  
+> fw01-net0: LAN  
+> wks01-net0: LAN  
+> dhcp01-net0: LAN  
+> ad01-net0: LAN  
+
+Now that that is complete, we'll next go ahead and get the firewall squared away.
 
 
+
+'''
